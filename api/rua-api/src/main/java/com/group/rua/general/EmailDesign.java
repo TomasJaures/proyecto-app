@@ -78,7 +78,7 @@ public final class EmailDesign {
                         padding:20px;
                         font-size:14px;
                         color:#666666;
-                      ">
+                      "> //asdsajdkskdlsajdlakjdsklad
                         Si no solicitaste esta confirmación, ignora este correo.
                         <br><br>
                         <strong>El equipo RUA</strong>
